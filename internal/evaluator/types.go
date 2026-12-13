@@ -1,4 +1,3 @@
-
 package evaluator
 
 import "time"
